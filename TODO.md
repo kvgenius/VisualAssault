@@ -1,7 +1,7 @@
 # TODO
 
 This repo's own backlog, not a KVG_Standards compliance checklist (see
-[KVG_Standards](https://github.com/gerp93/KVG_Standards)). Just what's not built yet.
+[KVG_Standards](https://github.com/kvgenius/KVG_Standards)). Just what's not built yet.
 
 ## Features
 

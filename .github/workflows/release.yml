@@ -94,7 +94,7 @@ jobs:
 
             Pin this tag (`${{ inputs.version }}`), never `main`. Either point your
             package manager at the tag, for example
-            `visual-assault-tkinter @ git+https://github.com/gerp93/VisualAssault.git@${{ inputs.version }}#subdirectory=packages/tkinter`,
+            `visual-assault-tkinter @ git+https://github.com/kvgenius/VisualAssault.git@${{ inputs.version }}#subdirectory=packages/tkinter`,
             or download the zip for your framework below. Avalonia apps copy the
             three files in `avalonia/VisualAssault/` into the app. See
-            [KVG_Standards' theme versioning](https://github.com/gerp93/KVG_Standards/blob/main/themes-versioning.md).
+            [KVG_Standards' theme versioning](https://github.com/kvgenius/KVG_Standards/blob/main/themes-versioning.md).

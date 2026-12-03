@@ -12,7 +12,7 @@ requires-python = ">=3.8"
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/gerp93/VisualAssault"
+Repository = "https://github.com/kvgenius/VisualAssault"
 
 [tool.setuptools.packages.find]
 include = ["visual_assault_flet*"]

@@ -33,7 +33,7 @@ whatever) from inside your app's repo, and swap in a theme name from the
 list below:
 
 ```
-Fetch https://raw.githubusercontent.com/gerp93/VisualAssault/main/themes/THEMES.md
+Fetch https://raw.githubusercontent.com/kvgenius/VisualAssault/main/themes/THEMES.md
 and apply the "<theme name>" theme to this app. Detect this app's styling
 mechanism (CSS, Tailwind, a JS theme object, Tkinter, etc.) and produce one
 native theme file using that mechanism, transcribing the theme's color
@@ -80,7 +80,7 @@ at [`packages/css`](packages/css), [`packages/tkinter`](packages/tkinter),
 [`packages/flet`](packages/flet), [`packages/angular`](packages/angular),
 and [`packages/avalonia`](packages/avalonia) (plain source files you copy in,
 not a NuGet package). Every push to `main` cuts a tagged
-[GitHub Release](https://github.com/gerp93/VisualAssault/releases) with one
+[GitHub Release](https://github.com/kvgenius/VisualAssault/releases) with one
 downloadable zip per package (`visual-assault-<framework>-vX.Y.Z.zip`).
 **Pin a tag, never `main`**: point your package manager at `@vX.Y.Z`, or
 download the zip from that release. The zips under [`releases/`](releases)
@@ -100,7 +100,7 @@ if you want to find out (or force an enslaved GPU to explain it to you), the mac
 
 ## Releases and standards
 
-This repo follows [KVG_Standards](https://github.com/gerp93/KVG_Standards).
+This repo follows [KVG_Standards](https://github.com/kvgenius/KVG_Standards).
 Releases are automatic: `.github/workflows/auto-release.yml` tags every push to
 `main` (Conventional Commits pick the bump: `feat:` minor, `feat!:` major,
 anything else patch), stamps the version into the package manifests on the

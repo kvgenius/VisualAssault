@@ -11,7 +11,7 @@ exists for reference and for anyone who wants the reasoning spelled out.
 I want to apply the "<THEME NAME>" theme from the Visual Assault theme
 library to this app. The theme's exact token values are here:
 
-https://raw.githubusercontent.com/gerp93/VisualAssault/main/themes/THEMES.md
+https://raw.githubusercontent.com/kvgenius/VisualAssault/main/themes/THEMES.md
 
 (If you can't fetch URLs, I'll paste the theme's block below instead.)
 
