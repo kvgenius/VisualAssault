@@ -1,6 +1,6 @@
 {
   "name": "visual-assault-css",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Loud, deliberately eye-searing CSS themes as custom properties. Generated from themes/THEMES.md.",
   "main": "themes.css",
   "style": "themes.css",
